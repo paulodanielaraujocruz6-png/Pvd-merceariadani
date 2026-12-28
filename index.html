@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDV - Mercearia da Dani</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>MERCEARIA DA DANI</h1>
+<p>Sistema de Frente de Caixa</p>
+</header>
+
+<main>
+<h2>Registrar venda</h2>
+<input id="codigo" placeholder="Bipe o produto aqui">
+
+<h3>Produtos da compra</h3>
+<table>
+<tbody id="lista"></tbody>
+</table>
+
+<h2>TOTAL: R$ <span id="total">0,00</span></h2>
+
+<h2>Cadastrar produto</h2>
+<input id="novoCodigo" placeholder="Código de barras">
+<input id="novoNome" placeholder="Nome">
+<input id="novoPreco" type="number" placeholder="Preço">
+<button onclick="cadastrarProduto()">Cadastrar</button>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
